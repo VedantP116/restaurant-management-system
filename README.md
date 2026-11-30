@@ -1,6 +1,6 @@
 # Restaurant Management System
 
-A university team project built by Team 18 at Royal Holloway. The application connects a React frontend to a Java Spring Boot backend. It supports restaurant workflows including menu management, customer orders, kitchen service, billing and staff rotas.
+The application connects a React frontend to a Java Spring Boot backend. It supports restaurant workflows including menu management, customer orders, kitchen service, billing and staff rotas.
 
 ## Explore the project
 
@@ -25,6 +25,3 @@ npm run dev
 
 Use the local URL printed by Vite. Run the backend tests with `mvn test` in Backend and the frontend tests with `npm test` in Frontend.
 
-## Credits
-
-This repository contains a snapshot of Team 18's shared coursework.
